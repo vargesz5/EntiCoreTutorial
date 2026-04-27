@@ -1,0 +1,14 @@
+C:\Users\Máté\Documents\Programozas\Iskola\Mesterlevel\Asztali\TourCosole\TourConsoleApp\TourConsoleApp\obj\Debug\net8.0\TourConsoleApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Máté\Documents\Programozas\Iskola\Mesterlevel\Asztali\TourCosole\TourConsoleApp\TourConsoleApp\obj\Debug\net8.0\TourConsoleApp.AssemblyInfoInputs.cache
+C:\Users\Máté\Documents\Programozas\Iskola\Mesterlevel\Asztali\TourCosole\TourConsoleApp\TourConsoleApp\obj\Debug\net8.0\TourConsoleApp.AssemblyInfo.cs
+C:\Users\Máté\Documents\Programozas\Iskola\Mesterlevel\Asztali\TourCosole\TourConsoleApp\TourConsoleApp\obj\Debug\net8.0\TourConsoleApp.csproj.CoreCompileInputs.cache
+C:\Users\Máté\Documents\Programozas\Iskola\Mesterlevel\Asztali\TourCosole\TourConsoleApp\TourConsoleApp\bin\Debug\net8.0\TourConsoleApp.exe
+C:\Users\Máté\Documents\Programozas\Iskola\Mesterlevel\Asztali\TourCosole\TourConsoleApp\TourConsoleApp\bin\Debug\net8.0\TourConsoleApp.deps.json
+C:\Users\Máté\Documents\Programozas\Iskola\Mesterlevel\Asztali\TourCosole\TourConsoleApp\TourConsoleApp\bin\Debug\net8.0\TourConsoleApp.runtimeconfig.json
+C:\Users\Máté\Documents\Programozas\Iskola\Mesterlevel\Asztali\TourCosole\TourConsoleApp\TourConsoleApp\bin\Debug\net8.0\TourConsoleApp.dll
+C:\Users\Máté\Documents\Programozas\Iskola\Mesterlevel\Asztali\TourCosole\TourConsoleApp\TourConsoleApp\bin\Debug\net8.0\TourConsoleApp.pdb
+C:\Users\Máté\Documents\Programozas\Iskola\Mesterlevel\Asztali\TourCosole\TourConsoleApp\TourConsoleApp\obj\Debug\net8.0\TourConsoleApp.dll
+C:\Users\Máté\Documents\Programozas\Iskola\Mesterlevel\Asztali\TourCosole\TourConsoleApp\TourConsoleApp\obj\Debug\net8.0\refint\TourConsoleApp.dll
+C:\Users\Máté\Documents\Programozas\Iskola\Mesterlevel\Asztali\TourCosole\TourConsoleApp\TourConsoleApp\obj\Debug\net8.0\TourConsoleApp.pdb
+C:\Users\Máté\Documents\Programozas\Iskola\Mesterlevel\Asztali\TourCosole\TourConsoleApp\TourConsoleApp\obj\Debug\net8.0\TourConsoleApp.genruntimeconfig.cache
+C:\Users\Máté\Documents\Programozas\Iskola\Mesterlevel\Asztali\TourCosole\TourConsoleApp\TourConsoleApp\obj\Debug\net8.0\ref\TourConsoleApp.dll

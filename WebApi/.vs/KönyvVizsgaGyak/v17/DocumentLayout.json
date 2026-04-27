@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\M\u00E1t\u00E9\\Documents\\Programozas\\Iskola\\Mesterlevel\\Backend\\2026.03.17Gyakvizsga\\K\u00F6nyvVizsgaGyak\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3146BFE4-1719-481F-BF99-B92D6749ADE3}|K\u00F6nyvVizsgaGyak\\K\u00F6nyvVizsgaGyak.csproj|c:\\users\\m\u00E1t\u00E9\\documents\\programozas\\iskola\\mesterlevel\\backend\\2026.03.17gyakvizsga\\k\u00F6nyvvizsgagyak\\k\u00F6nyvvizsgagyak\\models\\authors.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3146BFE4-1719-481F-BF99-B92D6749ADE3}|K\u00F6nyvVizsgaGyak\\K\u00F6nyvVizsgaGyak.csproj|solutionrelative:k\u00F6nyvvizsgagyak\\models\\authors.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3146BFE4-1719-481F-BF99-B92D6749ADE3}|K\u00F6nyvVizsgaGyak\\K\u00F6nyvVizsgaGyak.csproj|c:\\users\\m\u00E1t\u00E9\\documents\\programozas\\iskola\\mesterlevel\\backend\\2026.03.17gyakvizsga\\k\u00F6nyvvizsgagyak\\k\u00F6nyvvizsgagyak\\controllers\\authorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3146BFE4-1719-481F-BF99-B92D6749ADE3}|K\u00F6nyvVizsgaGyak\\K\u00F6nyvVizsgaGyak.csproj|solutionrelative:k\u00F6nyvvizsgagyak\\controllers\\authorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuthorsController.cs",
+              "DocumentMoniker": "C:\\Users\\M\u00E1t\u00E9\\Documents\\Programozas\\Iskola\\Mesterlevel\\Backend\\2026.03.17Gyakvizsga\\K\u00F6nyvVizsgaGyak\\K\u00F6nyvVizsgaGyak\\Controllers\\AuthorsController.cs",
+              "RelativeDocumentMoniker": "K\u00F6nyvVizsgaGyak\\Controllers\\AuthorsController.cs",
+              "ToolTip": "C:\\Users\\M\u00E1t\u00E9\\Documents\\Programozas\\Iskola\\Mesterlevel\\Backend\\2026.03.17Gyakvizsga\\K\u00F6nyvVizsgaGyak\\K\u00F6nyvVizsgaGyak\\Controllers\\AuthorsController.cs",
+              "RelativeToolTip": "K\u00F6nyvVizsgaGyak\\Controllers\\AuthorsController.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAowEoAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T13:05:24.95Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Authors.cs",
+              "DocumentMoniker": "C:\\Users\\M\u00E1t\u00E9\\Documents\\Programozas\\Iskola\\Mesterlevel\\Backend\\2026.03.17Gyakvizsga\\K\u00F6nyvVizsgaGyak\\K\u00F6nyvVizsgaGyak\\Models\\Authors.cs",
+              "RelativeDocumentMoniker": "K\u00F6nyvVizsgaGyak\\Models\\Authors.cs",
+              "ToolTip": "C:\\Users\\M\u00E1t\u00E9\\Documents\\Programozas\\Iskola\\Mesterlevel\\Backend\\2026.03.17Gyakvizsga\\K\u00F6nyvVizsgaGyak\\K\u00F6nyvVizsgaGyak\\Models\\Authors.cs",
+              "RelativeToolTip": "K\u00F6nyvVizsgaGyak\\Models\\Authors.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T13:07:35.2Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
